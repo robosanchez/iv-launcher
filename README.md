@@ -67,7 +67,16 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
 
 ## Qué esperar
 
-En una RTX 5070 con Series S, DLSS calidad y generación de frames x2: unos 20-23 fps reales, unos 40 en pantalla. Hay tirones sueltos y alguna cosa que se ve rara: es un trabajo en marcha.
+Medido en una RTX 5070 de 12 GB con un Ryzen 7 9800X3D y 32 GB de RAM, con Series S y DLSS calidad:
+
+| Situación | Sin generación de frames | Con generación x2 |
+|---|---|---|
+| Quieto o andando | unos **30-31 fps** | unos 30 reales, **unos 60 en pantalla** |
+| Conduciendo por la ciudad | unos **25-27 fps** (frame típico de 36 ms) | sin medir todavía |
+
+- Lo que más manda es el **procesador**: prepara cada frame para la tarjeta, y al conducir hay mucho más que preparar. Con un procesador más modesto los fps bajan más que con una tarjeta más modesta.
+- Quedan tirones sueltos, sobre todo conduciendo y al entrar en zonas nuevas, y alguna cosa que se ve rara: es un trabajo en marcha.
+- La generación de frames solo en RTX 40 y 50 con 10 GB o más; en tarjetas con menos memoria es mejor dejarla apagada.
 
 ## Si falla
 
