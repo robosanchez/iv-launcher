@@ -10,7 +10,7 @@ Launcher para Windows que abre en PC **tu propia copia** de un juego de Xbox Ser
 
 Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows protegió su PC", pulsa "Más información" y "Ejecutar de todas formas" (pasa con cualquier programa sin firma).
 
-![Pantalla de inicio](fotos/inicio.png)
+![Pantalla de inicio](fotos/inicio-2.png)
 
 ## Qué trae
 
@@ -39,13 +39,13 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
 
 ![Novedades](fotos/novedades.png)
 
-![Ajustes](fotos/ajustes.png)
+![Ajustes](fotos/ajustes-2.png)
 
-![Ajustes del procesador](fotos/procesador.png)
+![Ajustes del procesador](fotos/procesador-2.png)
 
 ![Ajustes del launcher](fotos/este-launcher.png)
 
-![Comprobar](fotos/comprobar.png)
+![Comprobar](fotos/comprobar-2.png)
 
 ## Qué hace falta
 
