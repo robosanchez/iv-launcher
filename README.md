@@ -14,7 +14,12 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
 
 ## Qué trae
 
+- **Bienvenida la primera vez.** Cuatro pasos: busca el juego, ajusta la imagen a tu PC y te cuenta cómo se juega.
 - **Jugar con un clic.** Busca el juego solo, lo abre y se minimiza mientras juegas. Cuando lo cierras, vuelve y te dice cómo fue la última partida (minutos y fps).
+- **Novedades.** Un panel con lo que trae cada versión; tras actualizar se abre solo.
+- **Pantalla de carga y reparar.** Al abrirse comprueba que los archivos del motor están bien; si alguno se estropea, Comprobar lo vuelve a bajar con un botón, sin tocar tus ajustes.
+- **Versiones de prueba.** Si las activas en Ajustes, recibes las mejoras antes que nadie (pueden fallar más). Si no, solo las normales.
+- **Imagen de fondo.** Pon una imagen tuya detrás del botón de jugar (sale desenfocada).
 - **Ajuste automático.** Mira tu tarjeta gráfica, su memoria, tu procesador y tu RAM y pone al momento lo que mejor les va, sin abrir el juego. La primera vez lo hace solo.
 - **Barra de progreso** mientras se preparan los efectos, con el paso en que va y el tiempo que queda.
 - **Actualizaciones automáticas.** Al abrirse mira si hay una versión nueva; con un clic la baja, comprueba que el archivo es el correcto, la instala y se vuelve a abrir. Tus ajustes no se tocan.
@@ -28,9 +33,17 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
   - Controles: mando, ratón y teclado, cámara del coche.
   - Avanzado (plegado): los interruptores técnicos del motor, con un botón "De fábrica".
 
+![Pantalla de carga](fotos/carga.png)
+
+![Bienvenida](fotos/bienvenida.png)
+
+![Novedades](fotos/novedades.png)
+
 ![Ajustes](fotos/ajustes.png)
 
 ![Ajustes del procesador](fotos/procesador.png)
+
+![Ajustes del launcher](fotos/este-launcher.png)
 
 ![Comprobar](fotos/comprobar.png)
 
