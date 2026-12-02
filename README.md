@@ -19,6 +19,7 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
 - **Novedades.** Un panel con lo que trae cada versión; tras actualizar se abre solo.
 - **Pantalla de carga y reparar.** Al abrirse comprueba que los archivos del motor están bien; si alguno se estropea, Comprobar lo vuelve a bajar con un botón, sin tocar tus ajustes.
 - **Versiones de prueba.** Si las activas en Ajustes, recibes las mejoras antes que nadie (pueden fallar más). Si no, solo las normales.
+- **Mods y motores.** Elige con qué motor juegas (puedes añadir otro victory.exe o un zip) y activa, desactiva, añade o quita mods (.dll).
 - **Imagen de fondo.** Pon una imagen tuya detrás del botón de jugar (sale desenfocada).
 - **Ajuste automático.** Mira tu tarjeta gráfica, su memoria, tu procesador y tu RAM y pone al momento lo que mejor les va, sin abrir el juego. La primera vez lo hace solo.
 - **Barra de progreso** mientras se preparan los efectos, con el paso en que va y el tiempo que queda.
@@ -44,6 +45,8 @@ Descomprímelo donde quieras y abre `IV Launcher.exe`. Si Windows dice "Windows 
 ![Ajustes del procesador](fotos/procesador-2.png)
 
 ![Ajustes del launcher](fotos/este-launcher.png)
+
+![Mods y motores](fotos/mods.png)
 
 ![Comprobar](fotos/comprobar-2.png)
 
